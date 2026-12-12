@@ -24,20 +24,17 @@ function App() {
     {
       image: '/images/memories/memory1.png',
       title: 'A Little Moment',
-      description:
-        'One of those moments I wish I could pause forever.',
+      description: 'One of those moments I wish I could pause forever.',
     },
     {
       image: '/images/memories/memory2.png',
       title: 'My Favourite Smile',
-      description:
-        'A smile that makes even ordinary days special.',
+      description: 'A smile that makes even ordinary days special.',
     },
     {
       image: '/images/memories/memory3.png',
       title: 'Us, Always',
-      description:
-        'A memory I will always carry in my heart.',
+      description: 'A memory I will always carry in my heart.',
     },
   ];
 
@@ -326,7 +323,7 @@ function App() {
               A LETTER FROM DANNY
             </span>
 
-            <h2>My Dearest Ruby,</h2>
+            <h2>My Dearest Ruby, ❤️</h2>
 
             <div className="letter-divider">
               <span>♥</span>
@@ -334,48 +331,47 @@ function App() {
 
             <div className="letter-body">
               <p>
-                I never expected that a simple game
-                would introduce me to someone as
-                sweet and precious as you.
+                Never in a million years did I think that a simple game would lead me to someone who would become such a special part of my life and heart.
               </p>
 
               <p>
-                When we first met on OneState,
-                I had no idea that an ordinary
-                moment would become the beginning
-                of something so special.
+                When we first met on OneState, I had no idea that meeting you would become the best thing that ever happened to me. What started as something so unexpected turned into something I never want to lose.
               </p>
 
               <p>
-                Somehow, through conversations,
-                laughter, and all the little moments
-                in between, you became someone
-                I genuinely look forward to.
+                Somewhere between our endless conversations, our laughter, our arguments, and those nights when neither of us wanted to hang up, you became so much more than just someone I met through a game. You became my happiness, my comfort, my little baby, my adorable lovey. You are the only person I want to spend the rest of my life with.
               </p>
 
               <p>
-                I don't know if you realise just
-                how much happiness your presence
-                brings, but I hope you never doubt
-                how special you are to me.
+                Ruby, I wish you could see yourself through my eyes, even for just a moment. Maybe then you would understand why you’re so precious to me, why your smile means so much, and even the smallest moments with you mean everything to me.
               </p>
 
               <p>
-                This website is just a small way
-                of reminding you that you are
-                appreciated, cherished, and thought
-                about more often than you know.
+                I love hearing your voice. I love hearing your laughs. I love making you laugh. I love everything about you. Having you around me makes everything feel so complete inside.
+              </p>
+
+              <p>
+                I know I’m not perfect, even when we fight and argue, and I may not always find the right words to express how deeply I feel about you, but please never doubt how much you mean to me and how much I love and adore you.
+              </p>
+
+              <p>
+                I love every single moment with you. I love babying you and making you feel better during your difficult days. I love our silly conversations, the late-night calls, the sleepy goodnights, and the good mornings. I want to keep making memories with you and discovering more reasons to fall in love with you more and more every day.
               </p>
 
               <div className="letter-highlight">
-                You were an unexpected surprise,
-                and one I would choose all over again.
+                If I could go back to the day we first met, knowing everything I know now, I would still choose you. In a heartbeat. Every single time. ❤️
               </div>
 
               <p>
-                Thank you for being you, Ruby.
-                Thank you for becoming one of my
-                favourite unexpected parts of life.
+                This little website will never be enough to express everything I feel for you, but I hope whenever you open it, you’re reminded that somewhere in this world, there’s someone who thinks about you, misses you, cares deeply about you, and feels incredibly lucky to have met you.
+              </p>
+
+              <p>
+                Thank you for being my unexpected blessing, my favorite person, and such a beautiful part of my life.
+              </p>
+
+              <p>
+                I love you more than these words could ever explain, Ruby. ❤️
               </p>
             </div>
 
