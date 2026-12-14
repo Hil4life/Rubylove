@@ -1335,3 +1335,25 @@ a {
     font-size: 15px;
   }
 }
+
+.anniversary-message {
+  max-width: 480px;
+  margin: 22px auto;
+  color: #f3b2c1;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  font-style: italic;
+  line-height: 1.7;
+  text-align: center;
+  text-shadow: 0 0 15px rgba(237, 130, 155, 0.3);
+  animation: anniversaryGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes anniversaryGlow {
+  from {
+    text-shadow: 0 0 8px rgba(237, 130, 155, 0.2);
+  }
+  to {
+    text-shadow: 0 0 20px rgba(237, 130, 155, 0.6);
+  }
+}

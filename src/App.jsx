@@ -133,7 +133,9 @@ function App() {
             Ruby, this little corner of the internet
             was made just for you.
           </p>
-
+              <p className="anniversary-message">
+            Happy Anniversary baby, I love you more than these words can ever explain, Ruby ❤️🍒
+           </p>
           <button
             className="open-letter-btn"
             onClick={openSurprise}
