@@ -22,7 +22,7 @@ function App() {
 
   const memories = [
     {
-      image: '/images/memories/memory1.png',
+      image: '/images/memories/memory 1.png',
       title: 'A Little Moment',
       description: 'One of those moments I wish I could pause forever.',
     },
